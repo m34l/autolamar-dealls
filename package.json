@@ -1,0 +1,15 @@
+{
+  "name": "autolamar-dealls",
+  "version": "1.0.0",
+  "description": "Auto apply jobs on Dealls platform.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
